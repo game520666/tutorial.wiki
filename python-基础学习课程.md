@@ -5,8 +5,8 @@
 这里在Github频道上面分享些课程内容，大家共同进步哦
 
 
-[Learn Python Programming Masterclass ](https://cutt.ly/orrpnFe)   <br/>
-[Complete Python Bootcamp: Go from zero to hero in Python 3](https://cutt.ly/urrpm3l)
+python 大师课程[Learn Python Programming Masterclass ](https://cutt.ly/orrpnFe)   <br/>
+python 训练营课程 [Complete Python Bootcamp: Go from zero to hero in Python 3](https://cutt.ly/urrpm3l)
 
 基本上从零基础的内容怎么编译， 怎么写条件语句，怎么写复杂的循环。<br/>
 还有怎么写Function 和 对象编程。<br/>
