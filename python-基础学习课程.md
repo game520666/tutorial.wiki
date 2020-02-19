@@ -41,5 +41,5 @@ python 训练营课程 [Complete Python Bootcamp: Go from zero to hero in Python
 
 Udemy 上的视频如果播放慢的话，可以下载下来看也是一样的。满满的干货。
 
-
+对于喜欢编程的同学欢迎留言交流: game520666@gmail.com
 
