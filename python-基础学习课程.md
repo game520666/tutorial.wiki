@@ -5,15 +5,28 @@
 这里在Github频道上面分享些课程内容，大家共同进步哦
 
 
-python 大师课程[Learn Python Programming Masterclass ](https://cutt.ly/orrpnFe)   <br/>
+python 大师课程 [Learn Python Programming Masterclass ](https://cutt.ly/orrpnFe)   <br/>
 python 训练营课程 [Complete Python Bootcamp: Go from zero to hero in Python 3](https://cutt.ly/urrpm3l)
 
-基本上从零基础的内容怎么编译， 怎么写条件语句，怎么写复杂的循环。<br/>
+基本上都是从零基础的内容介绍的 <br/>
+怎么编译， 怎么写条件语句，怎么写复杂的循环。<br/>
 还有怎么写Function 和 对象编程。<br/>
 连接数据库 .... 
 
 超级实用。 还有实际运行程序下载， 赞赞赞!  
 
+--------------------------------
+-- 课程介绍<br/>
+-- 如何安装<br/>
+-- 基本的语法 (变量， 数字表示， 字符 )<br/>
+-- 表达式， 条件语句， 循环语句<br/>
+-- 常用数据结构 (list, ranges, tuples)<br/>
+-- python 的directory 和 set<br/>
+-- IO <br/>
+-- 常用lib 和 function<br/>
+-- 对象编程<br/>
+..........
+--------------------------------
 
 [<img src="https://res.cloudinary.com/drvlvxidz/image/upload/v1581978454/tt-Github/education/001_yajnfa.png">](https://cutt.ly/orrpnFe)	
 
