@@ -15,7 +15,9 @@ python 训练营课程 [Complete Python Bootcamp: Go from zero to hero in Python
 
 超级实用。 还有实际运行程序下载， 赞赞赞!  
 
---------------------------------
+
+***
+
 -- 课程介绍<br/>
 -- 如何安装<br/>
 -- 基本的语法 (变量， 数字表示， 字符 )<br/>
@@ -26,7 +28,8 @@ python 训练营课程 [Complete Python Bootcamp: Go from zero to hero in Python
 -- 常用lib 和 function<br/>
 -- 对象编程<br/>
 ..........
---------------------------------
+
+***
 
 [<img src="https://res.cloudinary.com/drvlvxidz/image/upload/v1581978454/tt-Github/education/001_yajnfa.png">](https://cutt.ly/orrpnFe)	
 
