@@ -35,11 +35,12 @@ python 训练营课程 [Complete Python Bootcamp: Go from zero to hero in Python
 
 [<img src="https://res.cloudinary.com/drvlvxidz/image/upload/v1581978454/tt-Github/education/002_lmu7mi.png">](https://cutt.ly/orrpnFe)
 
-大家一般基础课程学完，老师也会推荐些Github上面的小的project 来练习。
+大家一般基础课程学完，老师也会推荐些Github上面的小的project 来练习。<br/>
 大家自己找找吧， 下次有空分享
 
 
-Udemy 上的视频如果播放慢的话，可以下载下来看也是一样的。满满的干货。
+Udemy 上的视频如果播放慢的话，可以下载下来看也是一样的。满满的干货。<br/>
+在线比较慢建议下载来看
 
 对于喜欢编程的同学欢迎留言交流: game520666@gmail.com
 
