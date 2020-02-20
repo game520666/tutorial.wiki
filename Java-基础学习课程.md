@@ -34,9 +34,11 @@ Java 也算的上复杂， 但是现在主要流行的语言。<br/>
 [<img src="https://res.cloudinary.com/drvlvxidz/image/upload/v1582156546/tt-Github/education/011_aksdhv.jpg">](https://cutt.ly/XrrpRKb)
 
 
-大家一般基础课程学完，老师也会推荐些Github上面的小的project 来练习。 大家自己找找吧， 下次有空分享
+大家一般基础课程学完，老师也会推荐些Github上面的小的project 来练习。 <br/>
+大家自己找找吧， 下次有空分享
 
-Udemy 上的视频如果播放慢的话，可以下载下来看也是一样的。满满的干货。
+Udemy 上的视频如果播放慢的话，可以下载下来看也是一样的。满满的干货。<br/>
+在线比较慢建议下载来看
 
 对于喜欢编程的同学欢迎留言交流: game520666@gmail.com
 
