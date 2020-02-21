@@ -13,7 +13,7 @@
 Java 也算的上复杂， 但是现在主要流行的语言。
 卷起袖子迈出自学第一步。
 
-1.  自学最好快速扫下基本概念和语法
+### 1.  自学最好快速扫下基本概念和语法
 
 最好是英语的那种在线tutorial,  例如
 
@@ -22,7 +22,7 @@ Java 也算的上复杂， 但是现在主要流行的语言。
 [Java Tutorial for Beginners: Learn in 7 Days](https://www.guru99.com/java-tutorial.html)
 
 
-2.   跟着Udemy 上的几个课程走一遍
+### 2.   跟着Udemy 上的几个课程走一遍
 
 都带字幕的没有压力。  基本上不光熟悉了Java 的很多基本内容。 重要的是开始有编程的感觉了。
 有可能视频在线有点慢，fang墙下载本地看把
@@ -34,7 +34,7 @@ Java 也算的上复杂， 但是现在主要流行的语言。
 
 [Introduction to Java for Programmers](https://cutt.ly/1rrpT5q)
 
-3.    通过参考书来炒饭
+### 3.    通过参考书来炒饭
 
 对于不太容易理解的内容感觉重要就去找本书看看。 可以推荐的有
 
